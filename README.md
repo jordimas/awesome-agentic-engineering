@@ -82,6 +82,7 @@
 
 - [Spec Kit](https://github.com/github/spec-kit) - GitHub's toolkit for spec-driven development, helping teams define what to build before letting agents implement it. ![Stars](https://img.shields.io/github/stars/github/spec-kit?style=flat&logo=github&label=)
 - [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) - Universal AI agent framework for agile, agentic-driven planning and execution across software, creative, and business domains. ![Stars](https://img.shields.io/github/stars/bmad-code-org/BMAD-METHOD?style=flat&logo=github&label=)
+- [spec-driven-template](https://github.com/asad-haider/spec-driven-template) - Clone-and-go GitHub template that runs Claude Code, Codex and OpenCode through a gated bootstrap (interview, stack ADR, per-stack rules) and then a spec, implement, verify, commit loop one slice at a time. ![Stars](https://img.shields.io/github/stars/asad-haider/spec-driven-template?style=flat&logo=github&label=)
 
 ## Multi-Agent Frameworks
 
